@@ -1,7 +1,7 @@
 # **1. Contexto Académico y Problemática Operativa**
 En el entorno universitario, es común que los estudiantes, docentes y personal administrativo olviden o pierdan pertenencias personales en salones, pasillos, bibliotecas y oficinas. Actualmente, la búsqueda y recuperación de estos objetos se realiza de forma desorganizada mediante preguntas directas en aulas, recorridos por distintas oficinas o publicaciones dispersas en grupos de mensajes como WhatsApp. 
 
-# **Necesidad de la Solución:**
+## **Necesidad de la Solución:**
 * Desarrollar una plataforma web (Wandering) que:
 * Permite a la comunidad universitaria registrar rápidamente objetos perdidos y encontrados mediante formularios estandarizados que incluyan categoría, descripción, fecha, ubicación y fotografía opcional.
 * Facilite la localización de pertenencias a través de un buscador con filtros avanzados por nombre, lugar, fecha y categoría.
