@@ -3,7 +3,7 @@ En el entorno universitario, es común que los estudiantes, docentes y personal 
 
 ## **Necesidad de la Solución:**
 Desarrollar una plataforma web (Wandering) que:
-* Permite a la comunidad universitaria registrar rápidamente objetos perdidos y encontrados mediante formularios estandarizados que incluyan categoría, descripción, fecha, ubicación.
+* Permite a la comunidad universitaria registrar rápidamente objetos perdidos y encontrados mediante formularios estandarizados que incluyan categoría, descripción, fecha, ubicación y imagen.
 * Facilite la localización de pertenencias a través de un buscador con filtros avanzados por nombre, lugar, fecha.
 * Conecte automáticamente reportes de objetos perdidos con publicaciones de objetos encontrados mostrando sugerencias de coincidencia por tipo, zona y descripción.
 * Ofrezca un sistema seguro de solicitudes de recuperación donde el propietario proporcione características privadas de verificación para comprobar la pertenencia antes de la entrega.
