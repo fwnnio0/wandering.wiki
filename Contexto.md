@@ -8,4 +8,3 @@ Desarrollar una plataforma web (Wandering) que:
 * Conecte automáticamente reportes de objetos perdidos con publicaciones de objetos encontrados mostrando sugerencias de coincidencia por tipo, zona y descripción.
 * Ofrezca un sistema seguro de solicitudes de recuperación donde el propietario proporcione características privadas de verificación para comprobar la pertenencia antes de la entrega.
 * Proporcione un panel administrativo para controlar las solicitudes, autorizar entregas, actualizar los estados de los artículos (disponible, solicitado, recuperado) y mantener un historial.
-* Genere reportes y estadísticas para la universidad sobre las zonas con mayor incidencia de extravíos y la efectividad en la devolución de los artículos.
